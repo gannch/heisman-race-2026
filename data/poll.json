@@ -4,39 +4,39 @@
   "player": "Jeremiah Smith",
   "team": "Ohio State",
   "pos": "WR",
-  "poll": "Last Word on Sports weekly Heisman poll",
-  "week": "After Week 11"
+  "poll": null,
+  "week": 12
  },
  {
   "rank": 2,
   "player": "Darian Mensah",
   "team": "Miami",
   "pos": "QB",
-  "poll": "Last Word on Sports weekly Heisman poll",
-  "week": "After Week 11"
+  "poll": null,
+  "week": 12
  },
  {
   "rank": 3,
-  "player": "CJ Carr",
-  "team": "Notre Dame",
-  "pos": "QB",
-  "poll": "Last Word on Sports weekly Heisman poll",
-  "week": "After Week 11"
- },
- {
-  "rank": 4,
   "player": "Devon Dampier",
   "team": "Utah",
   "pos": "QB",
-  "poll": "Last Word on Sports weekly Heisman poll",
-  "week": "After Week 11"
+  "poll": null,
+  "week": 12
+ },
+ {
+  "rank": 4,
+  "player": "CJ Carr",
+  "team": "Notre Dame",
+  "pos": "QB",
+  "poll": null,
+  "week": 12
  },
  {
   "rank": 5,
-  "player": "Jesse Legree",
-  "team": "Oregon State",
-  "pos": "WR",
-  "poll": "Last Word on Sports weekly Heisman poll",
-  "week": "After Week 11"
+  "player": "Gunner Stockton",
+  "team": "Georgia",
+  "pos": "QB",
+  "poll": null,
+  "week": 12
  }
 ]
